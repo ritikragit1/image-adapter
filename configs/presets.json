@@ -1,0 +1,22 @@
+{
+  "instagram_post": {
+    "w": 1080,
+    "h": 1080
+  },
+  "facebook_cover": {
+    "w": 820,
+    "h": 312
+  },
+  "twitter_header": {
+    "w": 1500,
+    "h": 500
+  },
+  "linkedin_banner": {
+    "w": 1584,
+    "h": 396
+  },
+  "youtube_thumbnail": {
+    "w": 1280,
+    "h": 720
+  }
+}

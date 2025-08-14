@@ -1,0 +1,10 @@
+
+numpy
+opencv-python
+Pillow
+tqdm
+paddleocr
+gradio
+# NOTE: torch is required for SAM/LaMa. Install the appropriate torch for your machine:
+# For CPU-only: pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+# For GPU: follow instructions at https://pytorch.org/get-started/locally/
